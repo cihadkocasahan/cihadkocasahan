@@ -1,90 +1,85 @@
 # **Cihad Kocaşahan**
 
-### **Yazılım Geliştirici | Sistem & Altyapı Uzmanı | AI & Otomasyon**
+**Yazılım Geliştirme | BT Operasyonları ve Sistem Yönetimi | Entegrasyon ve Otomasyon**
 
 **E-posta:** cihadkocasahan@gmail.com | **LinkedIn:** [linkedin.com/in/cihadkocasahan](https://linkedin.com/in/cihadkocasahan) | **GitHub:** [github.com/cihadkocasahan](https://github.com/cihadkocasahan)  
 **Konum:** Altıeylül, Balıkesir | **Çalışma Tercihi:** Remote / Hybrid / Onsite
 
 ---
 
-## 🚀 Özet
+## Özet
 
-20 yıllık bilişim ve elektronik tecrübesini, 2021 yılından itibaren profesyonel yazılım geliştirme kariyeriyle birleştiren bir yazılım uzmanıyım. Sağlık (HIS), Üretim (MES) ve Kurumsal Kaynak Planlama (ERP) sektörlerinde sistemlerin geliştirilmesi ve modernizasyonu süreçlerinde yer aldım.
+Son 4,5 yıldır profesyonel Delphi geliştiricisi olarak çalışıyorum. MES/ERP ve sağlık (HIS) sistemlerine yeni modüller yazdım, eski Delphi kod tabanlarını güncel sürümlere taşıdım, Sağlık Bakanlığı entegrasyonlarını geliştirdim ve dağıtım süreçlerini otomatikleştirdim.
 
-Yapay zekâ destekli geliştirme araçlarını (agentic coding, local LLM workflow'ları) kodlama, hata ayıklama, araştırma ve otomasyon süreçlerinde aktif olarak kullanıyorum. Çoklu ajan sistemleri ve otomasyon pipeline'ları tasarlıyor; ajan rollerini, context akışını ve araç delegasyonunu kurguluyor, uçtan uca sistem mimarileri geliştiriyorum.
+Yazılıma geçmeden önce 14 yıl kendi teknik servis ve BT hizmetleri işletmemi yönettim. İşe sahadaki en temel işlerden başlayıp ağ, uzaktan erişim, yedekleme ve kullanıcı yönetimine kadar her katmanda çalıştım. Bir yazılımın arka planına, altyapısına ve sahadaki işleyişine uçtan uca hakimim.
 
-REST API, webhook ve sistemler arası entegrasyon mantığına hâkim; analitik bakış açısıyla sorunları kök nedenine inerek çözüyorum. Her adımda aynı iki soruyu soruyorum: *"Bu işi her gün elle yapmak yerine nasıl otomatik hale getirebilirim? İşleri kolaylaştıracak araçları nasıl geliştirebilirim?"*
-
----
-
-## 🛠️ Teknik Yetkinlikler
-
-- **Delphi Modernizasyonu:** Legacy (D7, D2010) kod tabanlarının güncel Delphi sürümlerine (D11/D12) taşınması ve refactoring. Bileşen geçişleri ve modernizasyon (DevExpress VCL, TMS, FastReport, FireDAC, REST/HTTP, JSON).
-- **Veritabanı:** SQL Server, Firebird ve SQLite üzerinde sorgu optimizasyonu ve veritabanı tasarımı. PostgreSQL temel düzeyde kişisel projelerde kullanım.
-- **Sistem & Altyapı:** Proxmox VE üzerinde ZFS mirror sanallaştırma, unprivileged LXC konteynerleri ve KVM sanal makineleri yönetimi. Docker servis konsolidasyonu, AdGuard Home ile yerel DNS filtreleme/rewrite, Nginx Proxy Manager ile ters proxy/SSL ve güvenli uzaktan erişim (VPN, pfSense, ngrok/VNC).
-- **AI Destekli Çok Dilli Geliştirme:** C# / .NET / WPF / WinForms, Python, React, TypeScript/JavaScript alanlarında temel bilgi — AI destekli araçlar (agentic coding, code review, debugging) eşliğinde kişisel projeler ve prototip geliştirme. Teknolojiyi baştan sona ezberlemek yerine; problemi anlayıp, araştırıp, AI araçlarını etkin kullanarak çıktı üretme yetkinliği.
-- **AI & Otomasyon:** Çoklu ajan sistemleri ve otomasyon mimarileri tasarımı — ajan rolleri, context akışı ve araç delegasyonu. Model Context Protocol (MCP) ile özel sunucu geliştirme (ProxmoxMCP altyapı araçları), yerel LLM iş akışları, Mem0 (pgvector) ile kalıcı semantik hafıza ve N8N/Telegram (Hermes) tabanlı otomasyon filoları.
-- **Entegrasyon:** REST API, JSON, webhook ve sistemler arası entegrasyon geliştirme.
-- **Diller:** Delphi (Uzman), SQL (İleri), Python (Temel-Orta), C# (Temel-Orta).
-- **Araçlar:** Git, GitHub Actions, SVN, MSBuild, Jira, TeamCity, Docker, Proxmox VE, FastMCP SDK, Proxmox API.
+Yapay zekâ araçlarının gelişmesiyle birlikte kod yazmak kadar problemi doğru tanımlamak, mimariyi kurgulamak, sistemi bütüncül okuyabilmek ve doğru aracı seçmek de önem kazandı. Belirli bir stack'e bağlı kalmadan; analiz, sistem tasarımı, entegrasyon ve sürdürülebilirlik gibi temel mühendislik yaklaşımlarıyla çözümler üretebilirim.
 
 ---
 
-## 💼 İş Deneyimi
+## Katkı Sağlayabileceğim Alanlar
 
-### **Kalemzen Yazılım - Delphi Developer**
-*09.2024 - 15.10.2026*
-- Sağlık Bakanlığı entegrasyonları (SaglikNET, ENabiz, Medula) kapsamında sağlık yazılımları geliştirme.
-- Eski Delphi sürümlerinden (D7, D2010) güncel sürümlere geçiş ve modernizasyon çalışmaları.
-- Firebird üzerinde veri yönetimi ve sorgu optimizasyonu süreçleri.
-- TeamCity ve MSBuild kullanarak CI/CD süreçlerinin ve dağıtım otomasyonunun yönetimi.
-
-### **Mert Yazılım (Trex) - Delphi Developer**
-*03.2022 - 08.2024*
-- **Delphi 10.2 Tokyo** kullanarak MES/ERP sistemleri için masaüstü modül geliştirme çalışmaları.
-- Veri bütünlüğünü sağlamak için web panelleri ve veritabanı ekipleriyle koordineli operasyonlar.
-- TeamCity ve MSBuild ile CI/CD süreçlerinin ve dağıtım otomasyonunun aktif kullanımı.
-
-### **Geçiş ve Teknik Genişleme (Bursa)**
-*2020 - 2022 (Pandemi Süreci)*
-- **Otomotiv Elektroniği:** ECU (Beyin) programlama, elektronik kart tamiri ve araç diyagnostik malzemeleri kurulum/satış hizmetleri.
-- **IT Teknik Servis:** Bursa merkezli PC/IT teknik servis işletmelerinde donanım ve altyapı liderliği.
-- **Sektörel Deneyim:** Farklı sektörlerde (toptan satış/dağıtım) operasyonel süreç yönetimi ve teknik destek.
-
-### **Kocaşahan Bilgisayar ve Teknoloji - Kurucu / Sahip**
-*2006 - 2020 (14 Yıl)*
-- **Kurumsal ve Kamu:** Stratejik malzeme temini, periyodik bakım anlaşmaları ve BT danışmanlık hizmetleri.
-- **IT Destek Süreç Yönetimi:** Son kullanıcı (Windows, macOS, Android, Linux) donanım ve yazılım destek taleplerinin kayıt altına alınması, takibi ve sonuçlandırılması. Donanım (PC, Laptop, Yazıcı, El terminali ve çevre birimleri) arıza tespiti, upgrade ve bakım süreçleri.
-- **Kullanıcı & Cihaz Yönetimi:** Kullanıcı hesapları, yetkilendirme, cihaz kurulumları ve uç nokta yönetimi süreçleri.
-- **Altyapı ve Güvenlik:** CCTV güvenlik sistemleri kurulumu, kablolu/kablosuz ağ altyapısı (Switch, Wi-Fi Access Point) yönetimi ve uzak mesafe Wi-Fi iletişim ağları tasarımı.
-- **Veri ve İş Sürekliliği:** Sektörel ticari programlar için profesyonel yedekleme stratejileri ve veritabanı (DB) optimizasyon hizmetleri. BT donanım/yazılım envanteri takibi.
-- **Ağ ve Uzaktan Erişim:** Çok şubeli işletmeler için güvenli uzaktan erişim (VPN/Remote Desktop/pfSense) yapılandırmaları. Ağ ve internet bağlantı sorunlarının tespiti ve çözümü.
+- **Sıfırdan yazılım geliştirme:** Kullanıcıların ihtiyacını ve mevcut iş akışını inceleyip uygulamanın kapsamını belirleyebilirim. İş kurallarını netleştirip veri modelini ve arayüzü tasarlayabilir, projeye uygun teknolojilerle uygulamayı geliştirip test ederek kullanıma hazırlayabilirim.
+- **Mevcut uygulamaların bakımı ve modernizasyonu:** Devraldığım uygulamanın kodunu, veritabanını ve bağımlılıklarını inceleyip sorunları önceliklendirebilirim. Hataları giderebilir, yavaş çalışan işlemleri iyileştirebilir ve yeni işlevler ekleyebilirim. Uygulamayı güncel sürümlere taşırken mevcut iş kurallarını ve veri bütünlüğünü koruyabilirim.
+- **Entegrasyon ve otomasyon:** Kurum içi uygulamalarla üçüncü taraf hizmetler arasında REST API ve webhook’larla veri akışı kurabilirim. Sistemler arasında veri alanlarını eşleştirebilir ve aktarım hatalarının takibini sağlayabilirim. Tekrarlanan veri aktarımlarını, bildirimleri ve yazılım dağıtımlarını otomatikleştirebilirim.
+- **BT operasyonları ve sistem yönetimi:** Son kullanıcı ve saha cihazlarından sunucu, sanallaştırma ve ağ altyapısına kadar BT sistemlerinin kurulumunu, bakımını ve iyileştirilmesini üstlenebilirim. Donanım ve yazılım ihtiyaçlarını belirleyebilir, tedarik ve yenileme süreçlerini, envanteri, kullanıcı desteğini ve erişim yönetimini yürütebilirim. İş sürekliliği için yedekleme ve kurtarma süreçlerini planlayabilir, birden fazla sistemi etkileyen kesintilerde kök nedeni belirleyip hizmetleri yeniden devreye alabilirim.
+- **Yapay zekâ araçlarının kullanımı:** Yazılım geliştirmede farklı kod tabanlarını anlamak, değişiklik ve test hazırlamak için yapay zekâ araçlarından yararlanabilirim. Entegrasyonda veri akışlarını tasarlamak ve hataları incelemek, BT operasyonlarında ise sistem günlüklerini yorumlamak ve rutin işleri otomatikleştirmek için bu araçları kullanabilirim. Çıktıları teknik gereksinimlere göre değerlendirip uygulamadan önce doğrulayabilirim.
 
 ---
 
-## 💼 Portfolyo Demoları & Mimari Referans Projeleri
+## İş Deneyimi
 
-  - 💼 **[Gelesiye Çoklu Teknoloji Finans Ekosistemi (Delphi, WPF, Web/Cloud)](https://github.com/cihadkocasahan/Gelesiye-Web)**: "Her framework'ü ezberlemek yerine; problemi anlayıp, mimariyi tasarlayıp yapay zeka destekli geliştirme disipliniyle üretime alma" vizyonumun somut kanıtı olan açık kaynak finansal takip ekosistemi. Aynı iş mantığını, veri şemasını ve kurallarını üç farklı teknoloji yığınında uçtan uca uygular:
-    - 🔷 **[Gelesiye-Delphi](https://github.com/cihadkocasahan/Gelesiye-Delphi)**: Embarcadero Delphi 12, Win64, saf VCL, MVVM ve SQLite/Firebird repository desenli masaüstü sürümü.
-    - 🔶 **[Gelesiye-WPF](https://github.com/cihadkocasahan/Gelesiye-WPF)**: Modern .NET 10, C#, XAML ve CommunityToolkit.Mvvm desenli modern masaüstü sürümü.
-    - 🌐 **[Gelesiye-Web](https://github.com/cihadkocasahan/Gelesiye-Web)**: .NET 10, ABP Framework v9, PostgreSQL, Blazor WebApp, Docker altyapısı ve bağımsız WinForms saha istemcisi içeren kurumsal çok kiracılı (multi-tenant) bulut sürümü.
-- ⚡ **[Awesome-Delphi-AI](https://github.com/cihadkocasahan/Awesome-Delphi-AI):** Embarcadero Delphi ve Object Pascal ekosistemini modern yapay zekâ teknolojileriyle (LLM API'leri, ONNX çalışma zamanı, LangChain/MCP sarmalayıcıları, vektör veritabanları) buluşturan açık kaynak kürasyon ve otonom keşif merkezi. LLM sınıflandırmalı zamanlanmış GitHub tarama otomasyonu, canlı arama filtreleri ve çift dilli (İngilizce / Türkçe) kapsamlı dokümantasyon içerir.
-- 🔄 **[TitForGit](https://github.com/cihadkocasahan/TitForGit):** Saf Python standart kütüphanesiyle (sıfır bağımlılık) yazılmış, Tit-for-Tat oyun teorisi temelli karşılıklı GitHub etkileşim motoru. Cihaz akışı (Device Flow) ve PAT ile çift modlu kimlik doğrulama, mikro-dozajlı follow-back, organik niş keşif ve canlı Telegram radar bildirimleri sunan ~20 MB'lık Docker imajı olarak paketlenmiş web kontrol paneli içerir.
-- 🖥️ **[ProxmoxHomeLab](https://github.com/cihadkocasahan/ProxmoxHomeLab):** Git, GitHub, AI API'leri, Docker, MCP ve tool calling deneyimimi somutlaştıran; "Her teknolojiyi ezberlemek yerine problemi anlayan, araştıran ve işi otonom otomasyona dönüştüren" mühendislik vizyonumun canlı kanıtı olan açık kaynak kontrol düzlemi. Bare-metal Proxmox, AdGuard DNS ve Docker iş yüklerini AI ajanlarına bağlayarak; evden kurumsal işletmelere (ERP/MES, veritabanı, ağ güvenliği) tüm BT operasyonlarını tek merkezden konuşarak yönetmeye, self-healing reflekslere ve IoT/ESP32 köprüleriyle akıllı otomasyona imkan tanır.
-- 🦇 **[Shadow-SVN](https://github.com/cihadkocasahan/shadow-svn):** Uzak veya ücretsiz bulut servislerindeki Subversion (SVN) depolarını belirli periyotlarla yerel ortama otomatik yedekleyen ve artımsal (incremental) senkronize eden otonom aynalama motoru.
-- 📄 **[Profile-PDF-Automator](https://github.com/cihadkocasahan/Profile-PDF-Automator):** GitHub Actions üzerinde çalışan "Sıfır Yapılandırma (Zero-Config)" bir CI/CD aracı. Markdown profillerini Native Node.js motoruyla profesyonel PDF özgeçmişlerine otomatik olarak dönüştürür. API, webhook ve otomasyon mantığının gerçek üretimdeki kullanım örneği.
-- 🔌 **[mcp-over-nats-sample](https://github.com/cihadkocasahan/mcp-over-nats-sample):** İki PC arasında MCP JSON-RPC trafiğini NATS request/reply üzerinden taşıyan en yalın Rust (`async-nats` + `tokio`) örneği — API ve doğrudan IP bağlantısı yok. Üç küçük binary (local-proxy, remote-bridge, demo-server) yerel `nats-server` veya Synadia Cloud üzerinde çalışarak taşıma kurgusunu uçtan uca gösterir.
-- 🧩 **[ext-via-nats](https://github.com/cihadkocasahan/ext-via-nats):** Aynı NATS taşıma yaklaşımını tarayıcı kontrolüne uygular: Chrome MV3 eklentisi broker'a yalnızca dışa doğru bağlanarak başka bir makinedeki gerçek, oturumu açık Chrome'u sürer — debug portu ve gelen erişim yok, mevcut oturumlar korunur. stdio üzerinden MCP sunucusu ve düz CLI; subject düzeyinde yetkilendirme ve istek başına inbox yanıtı.
+### **Kalemzen Yazılım — Delphi Developer** *(09.2024 – 15.10.2026)*
+- Sağlık (HIS) sistemlerine yeni modüller ekledim ve mevcut modülleri güncelledim.
+- Sağlık Bakanlığı sistemleriyle (SaglikNET, e-Nabız, Medula) çift yönlü veri gönderme, veri alma ve servis entegrasyonları geliştirdim.
+- Laboratuvar sistemleri ile sağlık yazılımı arasında veri alışverişi sağlayan entegrasyonlar üzerinde çalıştım ve kurum sunucularında bu entegrasyonlara uzaktan destek verdim.
+- Eski Delphi sürümlerinden (D7, D2010) güncel sürümlere geçiş ve kod modernizasyonu yaptım.
+- Canlı sistemlerde ve mevcut kod tabanında hata tespiti (debugging), kök neden analizi ve çözüm süreçlerini yürüttüm.
+- Teknik destek ekibinin kaynağını belirleyemediği sorunları kurum sunucularına uzaktan bağlanarak inceledim ve kurumun yerel BT ortamından kaynaklanan sorunları giderdim.
+- Firebird üzerinde veri yönetimi ve sorgu optimizasyonu yaptım.
+- Jira, TeamCity ve MSBuild ile görev takibi, CI/CD ve dağıtım otomasyonu süreçlerinde aktif çalıştım.
+
+### **Mert Yazılım (Trex) — Delphi Developer** *(03.2022 – 08.2024)*
+- Delphi 10.2 Tokyo ile ERP, MES, MOM, muhasebe, üretim ve bakım süreçlerine yönelik masaüstü modüller geliştirdim.
+- Web ve saha panelleriyle haberleşme, arka planda çalışan zamanlı işler (scheduled jobs) ve veri bütünlüğü konularında veritabanı ve web ekipleriyle koordineli çalıştım.
+- Mevcut modüllerde hata tespiti, sorun giderme ve performans iyileştirme çalışmaları yürüttüm.
+- Jira, TeamCity, MSBuild, RAD Server ve Docker kullanılan proje ve dağıtım ortamlarında görev alarak bu araçların işleyişi hakkında pratik deneyim edindim.
+
+### **Otomotiv Elektroniği ve BT Teknik Servis (Bursa)** *(2020 – 2022)*
+- Otomotiv elektroniği (ECU programlama, kart tamiri, diyagnostik kurulumları) ve BT teknik servis/operasyon alanlarında çalıştım.
+
+### **Kocaşahan Bilgisayar ve Teknoloji — Kurucu / Sahip** *(2006 – 2020 — 14 Yıl)*
+- Şirketler ve kamu kurumları için BT danışmanlık, bakım anlaşmaları, donanım/yazılım envanter takibi ve son kullanıcı desteği yürüttüm.
+- Çok şubeli işletmelerde ağ altyapısı, VPN/pfSense ile uzaktan erişim, CCTV ve yedekleme sistemleri kurup yönettim.
 
 ---
 
-## 🎓 Eğitim & Sertifikalar
+## Teknik Yetkinlikler
 
-> 1997'den bu yana kesintisiz süren öz-öğrenim, 14 yıllık saha/altyapı işletmeciliği ve son 5 yılda kurumsal sistemlerde (ERP/MES/HIS) profesyonel yazılım geliştirme tecrübesiyle; güçlü bir pratik yetkinlik ve problem çözme refleksine sahibim. Her teknolojiyi ezberlemek yerine problemi anlamayı, araştırmayı ve AI araçlarıyla sürdürülebilir otomasyona dönüştürmeyi ilke edindim. Bu yolculuk; öğrenme hızımı, uyum yeteneğimi ve uçtan uca sistem kurma vizyonumu yansıtmaktadır.
+- **Diller:** Delphi (Uzman — D7, D2010, D10.2, D11/D12), SQL (İleri), Python (Temel-Orta), C# / .NET / WPF / WinForms (Temel-Orta), React / TypeScript (Temel)
+- **Bileşen & Entegrasyon:** DevExpress VCL, TMS, FastReport, FireDAC, RAD Server, REST API, JSON, Webhook
+- **Veritabanı:** Firebird, SQL Server, SQLite, PostgreSQL (temel)
+- **Sistem & Altyapı:** Proxmox VE (ZFS, LXC, KVM), Docker, Nginx Proxy Manager, AdGuard Home, pfSense, VPN, Windows/Linux yönetimi
+- **Araçlar & AI/Otomasyon:** Git, GitHub Actions, SVN, TeamCity, MSBuild, Jira, MCP sunucu geliştirme, yerel LLM iş akışları, N8N
 
-- **Yazılım Geliştirme Ustalık Belgesi** (2023, Milli Eğitim Bakanlığı)
-- **Delphi Teknikleri & OOP Sertifikaları** (2023, TrexAcademy)
-- **Object Oriented Programming Sertifikası** (2023, Digital Vizyon Akademi)
-- **Unity 401 & Mobile Development** (2024, Oyun Akademisi)
-- **Git & GitHub Uzmanlık Eğitimi** (2024)
-- **Bilgisayar Programcılığı & Temel BT** (2021, BTK Akademi)
+---
+
+## Örnek Projeler
+
+*Aşağıdaki çalışmalar canlı üretim projeleri değil; mimari yaklaşımımı, problem çözme tarzımı ve farklı teknolojilere bakış açımı göstermek için referans olarak geliştirdiğim örnek projelerdir.*
+
+- **Gelesiye ([Delphi](https://github.com/cihadkocasahan/Gelesiye-Delphi) | [WPF](https://github.com/cihadkocasahan/Gelesiye-WPF) | [Web](https://github.com/cihadkocasahan/Gelesiye-Web)):** Aynı iş kurallarını ve veri şemasını Delphi 12, .NET 10 WPF ve Blazor Web tarafında uygulayan finans takip uygulaması.
+- **ProxmoxHomeLab ([GitHub](https://github.com/cihadkocasahan/ProxmoxHomeLab)):** Proxmox, Docker ve AdGuard servislerini MCP ve yapay zekâ araçlarıyla yönetmeye yönelik altyapı projesi.
+- **Awesome-Delphi-AI ([GitHub](https://github.com/cihadkocasahan/Awesome-Delphi-AI)):** Delphi ekosistemini LLM, ONNX, MCP ve vektör veritabanı araçlarıyla buluşturan açık kaynak keşif ve kürasyon projesi. Hermes ile GitHub’da ilgili depoların taranmasını ve proje listesinin güncellenmesini otomatikleştirdim.
+- **[mcp-over-nats-sample](https://github.com/cihadkocasahan/mcp-over-nats-sample) & [ext-via-nats](https://github.com/cihadkocasahan/ext-via-nats):** Sanal makineleri ve uzak sistemleri farklı konumlardan, farklı platform ve araçlarla yönetmek için tasarladığım daha kapsamlı bir sistemin açık kaynak örnekleri. NATS üzerinden gelen bağlantı portu açmadan uzaktan MCP erişiminin ve tarayıcı otomasyonunun nasıl sağlanabileceğini gösterir.
+- **[Shadow-SVN](https://github.com/cihadkocasahan/shadow-svn) & [Profile-PDF-Automator](https://github.com/cihadkocasahan/Profile-PDF-Automator):** Artımsal SVN yedekleme aracı ve GitHub Actions üzerinde Markdown'dan otomatik PDF özgeçmiş üreten araç.
+
+---
+
+## Eğitim & Sertifikalar
+
+- Yazılım Geliştirme Ustalık Belgesi — Milli Eğitim Bakanlığı (2023)
+- Delphi Teknikleri & OOP Sertifikaları — TrexAcademy / Digital Vizyon Akademi (2023)
+- Unity 401 & Mobile Development — Oyun Akademisi (2024)
+- Git & GitHub Uzmanlık Eğitimi (2024)
+- Bilgisayar Programcılığı & Temel BT — BTK Akademi (2021)

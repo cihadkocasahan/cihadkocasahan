@@ -1,90 +1,85 @@
 # **Cihad Kocaşahan**
 
-### **Software Developer | Systems & Infrastructure Specialist | AI & Automation**
+**Software Development | IT Operations & Systems Administration | Integration & Automation**
 
 **Email:** cihadkocasahan@gmail.com | **LinkedIn:** [linkedin.com/in/cihadkocasahan](https://linkedin.com/in/cihadkocasahan) | **GitHub:** [github.com/cihadkocasahan](https://github.com/cihadkocasahan)  
-**Location:** Altıeylül, Balıkesir, Turkey | **Work Preference:** Remote / Hybrid / Onsite
+**Location:** Altıeylül, Balıkesir, Turkey | **Work Preferences:** Remote / Hybrid / On-site
 
 ---
 
-## 🚀 Summary
+## Summary
 
-A software expert blending 20 years of IT and electronics expertise with a professional software development career since 2021. Specialized in developing and modernizing systems in Healthcare HIS, Industrial MES, and Enterprise ERP sectors.
+I have four and a half years of professional experience as a Delphi developer. I built new modules for MES/ERP and healthcare information systems (HIS), migrated legacy Delphi codebases to newer versions, developed integrations with Ministry of Health systems, and automated software deployments.
 
-I actively use AI-powered development tools — including agentic coding environments and local LLM workflows — for coding, debugging, research, and automation. I design multi-agent systems and automation pipelines, defining agent roles, context flow, and tool delegation to build end-to-end system architectures.
+Before moving into software development, I ran my own technical support and IT services business for 14 years. I worked across the full range of IT operations, from basic on-site tasks to networking, remote access, backups, and user administration. That experience gave me a practical understanding of how software works internally, what infrastructure it relies on, and how people use it day to day.
 
-Proficient in REST APIs, webhooks, and cross-system integration logic. I dig into root causes analytically and build durable solutions. Two questions I bring to every challenge: *"How can I automate this instead of doing it manually every day? What tools can I build to make this easier?"*
-
----
-
-## 🛠️ Technical Expertise
-
-- **Delphi Modernization:** Expert migration of legacy codebases (D7, D2010) to modern Delphi versions (D11/D12) and advanced refactoring. Component modernization (DevExpress VCL, TMS, FastReport, FireDAC, REST/HTTP, JSON).
-- **Database:** Query optimization and database design on SQL Server, Firebird, and SQLite. PostgreSQL foundational knowledge used in personal projects.
-- **Systems & Infrastructure:** Proxmox VE with ZFS mirrored storage, unprivileged LXC containers, and KVM virtual machine management. Docker service consolidation, local DNS filtering/rewrites via AdGuard Home, reverse proxy & SSL via Nginx Proxy Manager, and secure remote connectivity (VPN, pfSense, ngrok/VNC).
-- **AI-Assisted Multi-Stack Development:** Foundational knowledge across C# / .NET / WPF / WinForms, Python, React, and TypeScript/JavaScript — actively used alongside agentic coding tools for personal projects and prototyping. The approach: understand the problem, research, and leverage AI tools effectively to deliver output — rather than memorizing every framework end-to-end.
-- **AI & Automation:** Designing multi-agent systems and automation pipelines — agent roles, context flow, and tool delegation. Custom Model Context Protocol (MCP) server development (ProxmoxMCP infrastructure tools), local LLM workflows, persistent semantic memory (Mem0/pgvector), and N8N/Telegram (Hermes) automation fleets.
-- **Integration:** REST API, JSON, webhook, and cross-system integration development.
-- **Languages:** Delphi (Expert), SQL (Advanced), Python (Basic-Intermediate), C# (Basic-Intermediate).
-- **Tools:** Git, GitHub Actions, SVN, MSBuild, Jira, TeamCity, Docker, Proxmox VE, FastMCP SDK, Proxmox API.
+As AI development tools have advanced, defining the problem, designing the architecture, understanding the whole system, and choosing the right tools have become as important as writing the code. I can work across technology stacks by applying core engineering practices in analysis, system design, integration, and long-term maintainability.
 
 ---
 
-## 💼 Work Experience
+## Where I Can Contribute
 
-### **Kalemzen Yazılım - Delphi Developer**
-*09.2024 - Oct 15, 2026*
-- Developing healthcare software and Ministry of Health integrations (SaglikNET, ENabiz, Medula).
-- Migrating legacy Delphi codebases (D7, D2010) to modern versions and leading modernization efforts.
-- Database management and query optimization on Firebird.
-- Implementing CI/CD processes and deployment automation using TeamCity and MSBuild.
-
-### **Mert Yazılım (Trex) - Delphi Developer**
-*03.2022 - 08.2024*
-- Desktop module development for industrial MES/ERP systems using **Delphi 10.2 Tokyo**.
-- Collaborating with web and database teams to ensure data integrity across synchronized systems.
-- Active utilization of TeamCity and MSBuild for CI/CD and automated deployments.
-
-### **Transition & Technical Expansion (Bursa)**
-*2020 - 2022 (Pandemic Era)*
-- **Automotive Electronics:** ECU programming, electronic board repair, and vehicle diagnostic equipment setup and sales.
-- **IT Technical Services:** Hardware and infrastructure leadership in Bursa-based PC/IT service centers.
-- **Strategic Logistics:** Operational management and technical support in wholesale distribution sectors.
-
-### **Kocaşahan Bilgisayar & Tech - Founder / Owner**
-*2006 - 2020 (14 Years)*
-- **Corporate & Government:** Strategic material procurement, maintenance contracts, and IT consultancy services.
-- **IT Support Process Management:** End-user support (Windows, macOS, Android, Linux) for hardware and software issues — logging, tracking, and resolving technical support requests. Hardware (PC, Laptop, Printer, handheld terminals, peripherals) fault diagnosis, upgrade, and maintenance.
-- **User & Device Management:** User account management, authorization, device setup, and endpoint management workflows.
-- **Infrastructure & Security:** CCTV installation, wired/wireless network infrastructure (Switch, Wi-Fi Access Point) management, and long-distance wireless communication backbone design.
-- **Business Continuity:** Professional backup strategies and database optimization for enterprise commercial software. IT hardware/software inventory tracking.
-- **Network & Remote Access:** Implementing secure remote access (VPN/Remote Desktop/pfSense) configurations for multi-branch organizations. Network and internet connectivity troubleshooting and resolution.
+- **Software development from scratch:** I can review user needs and existing workflows to define the application’s scope. I can clarify the business rules, design the data model and interface, then build and test the application with technologies suited to the project and prepare it for rollout.
+- **Application maintenance and modernization:** I can review an inherited application’s code, database, and dependencies to prioritize issues. I can fix bugs, improve slow operations, and add features. When upgrading an application, I can preserve existing business rules and data integrity.
+- **Integration and automation:** I can connect internal applications and third-party services through REST APIs and webhooks. I can map data fields between systems and make transfer failures easier to track. I can also automate recurring transfers, notifications, and software deployments.
+- **IT operations and systems administration:** I can set up, maintain, and improve IT systems ranging from end-user and field devices to servers, virtualization, and network infrastructure. I can assess hardware and software needs, coordinate procurement and upgrades, and manage inventory, user support, and access. I can plan backup and recovery for business continuity, identify the root cause of outages that affect multiple systems, and restore services.
+- **Use of AI tools:** In software development, I can use AI tools to understand unfamiliar codebases and prepare changes and tests. I can use them to design data flows and investigate integration issues, and to interpret system logs and automate routine IT operations. I can review the outputs against technical requirements and verify them before putting them into use.
 
 ---
 
-## 💼 Portfolio Demos & Open Source Architecture
+## Work Experience
 
-  - 💼 **[Gelesiye Multi-Stack Ecosystem (Delphi, WPF, Web/Cloud)](https://github.com/cihadkocasahan/Gelesiye-Web)**: A production-grade ledger and accounts receivable/payable management ecosystem demonstrating the engineering mindset: *"Instead of memorizing frameworks, understand domain requirements and build scalable, clean-architecture software across stacks using AI-assisted workflows."* Solves the identical financial problem across three separate platforms sharing consistent domain rules:
-    - 🔷 **[Gelesiye-Delphi](https://github.com/cihadkocasahan/Gelesiye-Delphi)**: Win64 desktop implementation using Embarcadero Delphi 12, pure VCL, MVVM, and SQLite/Firebird repository pattern.
-    - 🔶 **[Gelesiye-WPF](https://github.com/cihadkocasahan/Gelesiye-WPF)**: Modern .NET 10 desktop application with C#, XAML, and CommunityToolkit.Mvvm architecture.
-    - 🌐 **[Gelesiye-Web](https://github.com/cihadkocasahan/Gelesiye-Web)**: Multi-tenant cloud SaaS solution built on .NET 10, ABP Framework v9, PostgreSQL, Blazor WebApp, and companion WinForms client with Docker containerization.
-- ⚡ **[Awesome-Delphi-AI](https://github.com/cihadkocasahan/Awesome-Delphi-AI):** A curated directory and autonomous discovery pipeline connecting Embarcadero Delphi / Object Pascal with the modern AI ecosystem (LLM APIs, ONNX, LangChain/MCP, vector DBs). Features scheduled discovery automations with LLM classification, interactive GitHub search links, and full bilingual documentation (English & Turkish).
-- 🔄 **[TitForGit](https://github.com/cihadkocasahan/TitForGit):** A reciprocal GitHub engagement engine built on Tit-for-Tat game theory using pure Python stdlib (zero dependencies). Features dual-mode authentication (Device Flow & PAT), micro-dosed follow-back, organic niche discovery, and live Telegram radar alerts — packaged as a ~20 MB Docker image with a web control deck.
-- 🖥️ **[ProxmoxHomeLab](https://github.com/cihadkocasahan/ProxmoxHomeLab):** An open-source control plane demonstrating production experience in Git, GitHub, AI APIs, Docker, MCP, and tool calling — embodying the engineering mindset: "Rather than memorizing every framework, understand the problem, research, and turn workflows into autonomous automations." Connects bare-metal Proxmox, AdGuard DNS, and Docker workloads to AI agents; enabling unified conversational IT management from homelabs to enterprise businesses (ERP/MES, databases, network security) with self-healing reflexes and IoT/ESP32 automation.
-- 🦇 **[Shadow-SVN](https://github.com/cihadkocasahan/shadow-svn):** An autonomous remote-to-local SVN mirroring and backup engine. Clones and incrementally synchronizes cloud/remote SVN repositories to local storage on a schedule, protecting code history against remote service outages.
-- 📄 **[Profile-PDF-Automator](https://github.com/cihadkocasahan/Profile-PDF-Automator):** A "Zero-Config" CI/CD pipeline built on GitHub Actions. Automatically converts Markdown profiles into professional PDF resumes using a native Node.js engine — a real-world example of API, webhook, and automation logic working end-to-end in production.
-- 🔌 **[mcp-over-nats-sample](https://github.com/cihadkocasahan/mcp-over-nats-sample):** A minimal Rust (`async-nats` + `tokio`) example carrying MCP JSON-RPC between two PCs over NATS request/reply — no API and no direct IP connection. Three small binaries (local-proxy, remote-bridge, demo-server) run on a local `nats-server` or Synadia Cloud, demonstrating the transport design end-to-end.
-- 🧩 **[ext-via-nats](https://github.com/cihadkocasahan/ext-via-nats):** Applies the same NATS transport to browser control: a Chrome MV3 extension dials outbound-only to the broker and drives a real, already-signed-in Chrome on another machine — no debug port, no inbound access, existing logins preserved. MCP server over stdio plus a plain CLI, with subject-level authorisation and per-request inbox replies.
+### **Kalemzen Yazılım — Delphi Developer** *(09.2024 – 15 October 2026)*
+- Added new modules to healthcare information systems (HIS) and updated existing ones.
+- Developed two-way data exchange and service integrations with Ministry of Health systems (SaglikNET, e-Nabız, Medula).
+- Worked on integrations for data exchange between laboratory systems and the healthcare application and supported these integrations remotely on client servers.
+- Migrated legacy Delphi projects from D7 and D2010 to newer versions and modernized the code.
+- Debugged issues in live systems and existing codebases, identified root causes, and implemented fixes.
+- Remotely accessed client servers to investigate issues the support team had been unable to diagnose and resolved problems originating in the client’s local IT environment.
+- Managed data and optimized queries in Firebird.
+- Used Jira, TeamCity, and MSBuild for task tracking, CI/CD, and automated deployments.
+
+### **Mert Yazılım (Trex) — Delphi Developer** *(03.2022 – 08.2024)*
+- Built desktop modules for ERP, MES, MOM, accounting, production, and maintenance workflows using Delphi 10.2 Tokyo.
+- Worked with database and web teams on communication with web and shop-floor panels, scheduled background jobs, and data integrity.
+- Diagnosed and fixed issues and improved performance in existing modules.
+- Gained hands-on experience with Jira, TeamCity, MSBuild, RAD Server, and Docker in project and deployment environments.
+
+### **Automotive Electronics and IT Technical Support (Bursa)** *(2020 – 2022)*
+- Worked in automotive electronics (ECU programming, circuit board repair, and diagnostic equipment installation) and in IT technical support and operations.
+
+### **Kocaşahan Bilgisayar ve Teknoloji — Founder / Owner** *(2006 – 2020 — 14 years)*
+- Provided IT consulting, managed maintenance agreements, tracked hardware and software inventories, and supported end users for businesses and public institutions.
+- Set up and managed network infrastructure, remote access via VPN and pfSense, CCTV, and backup systems for businesses with multiple sites.
 
 ---
 
-## 🎓 Education & Certifications
+## Technical Skills
 
-> Driven by continuous self-learning since 1997, 14 years of IT infrastructure management, and 5 years of professional software development across enterprise systems (ERP/MES/HIS) — equipped with deep practical proficiency and problem-solving reflexes. Guided by the principle of understanding root problems, researching independently, and shipping resilient automations with AI tools rather than rote memorization. This journey reflects my pace of learning, adaptability, and end-to-end system-building vision.
+- **Languages and Frameworks:** Delphi (Expert — D7, D2010, D10.2, D11/D12), SQL (Advanced), Python (Basic to Intermediate), C# / .NET / WPF / WinForms (Basic to Intermediate), React / TypeScript (Basic)
+- **Components and Integration:** DevExpress VCL, TMS, FastReport, FireDAC, RAD Server, REST APIs, JSON, webhooks
+- **Databases:** Firebird, SQL Server, SQLite, PostgreSQL (Basic)
+- **Systems and Infrastructure:** Proxmox VE (ZFS, LXC, KVM), Docker, Nginx Proxy Manager, AdGuard Home, pfSense, VPN, Windows and Linux administration
+- **Tools, AI, and Automation:** Git, GitHub Actions, SVN, TeamCity, MSBuild, Jira, MCP server development, local LLM workflows, n8n
 
-- **Mastery Certificate in Software Development** (2023, Ministry of National Education)
-- **Delphi Techniques & OOP Certifications** (2023, TrexAcademy)
-- **Object Oriented Programming Certificate** (2023, Digital Vizyon Akademi)
-- **Unity 401 & Mobile Development** (2024, Game Academy)
-- **Git & GitHub Expert Training** (2024)
-- **Computer Programming & Basic IT** (2021, BTK Academy)
+---
+
+## Portfolio Projects
+
+*I built these portfolio projects outside live production environments to show how I design systems, solve problems, and work with different technologies.*
+
+- **Gelesiye ([Delphi](https://github.com/cihadkocasahan/Gelesiye-Delphi) | [WPF](https://github.com/cihadkocasahan/Gelesiye-WPF) | [Web](https://github.com/cihadkocasahan/Gelesiye-Web)):** A financial tracking application that uses the same business rules and data schema across Delphi 12, .NET 10 WPF, and Blazor Web versions.
+- **ProxmoxHomeLab ([GitHub](https://github.com/cihadkocasahan/ProxmoxHomeLab)):** An infrastructure project for managing Proxmox, Docker, and AdGuard services with MCP and AI tools.
+- **Awesome-Delphi-AI ([GitHub](https://github.com/cihadkocasahan/Awesome-Delphi-AI)):** An open-source discovery and curation project connecting the Delphi ecosystem with LLM, ONNX, MCP, and vector database tools. I use Hermes to scan GitHub for relevant repositories and automatically update the project list.
+- **[mcp-over-nats-sample](https://github.com/cihadkocasahan/mcp-over-nats-sample) & [ext-via-nats](https://github.com/cihadkocasahan/ext-via-nats):** Open-source examples from a broader system I designed to manage virtual machines and remote systems from different locations using a range of platforms and tools. They demonstrate remote MCP access and browser automation over NATS without opening inbound ports.
+- **[Shadow-SVN](https://github.com/cihadkocasahan/shadow-svn) & [Profile-PDF-Automator](https://github.com/cihadkocasahan/Profile-PDF-Automator):** An incremental SVN backup tool and a GitHub Actions tool that generates PDF résumés from Markdown.
+
+---
+
+## Education & Certifications
+
+- Mastery Certificate in Software Development — Ministry of National Education (2023)
+- Delphi Techniques and OOP Certificates — TrexAcademy / Digital Vizyon Akademi (2023)
+- Unity 401 & Mobile Development — Oyun Akademisi (2024)
+- Git & GitHub Advanced Training (2024)
+- Computer Programming and IT Fundamentals — BTK Akademi (2021)
