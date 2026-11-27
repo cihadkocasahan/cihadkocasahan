@@ -10,6 +10,8 @@ I am open to roles in software development, integration, IT operations, and syst
 - **IT operations and systems administration** — Support users, manage devices and accounts, maintain networks and backups, and deploy services with Proxmox and Docker.
 - **Integration and automation** — Connect systems through REST APIs and webhooks, automate deployments, and reduce manual work in recurring processes.
 
+**Technical interests** — 3D printing, laser work, hobby CNC, and ESP32 electronics.
+
 ### 🚀 Selected Projects
 - 🔌 **[mcp-over-nats-sample](https://github.com/cihadkocasahan/mcp-over-nats-sample):** Minimal Rust example carrying MCP JSON-RPC between two PCs over NATS request/reply — no API, no direct IP. Three binaries (local-proxy, remote-bridge, demo-server); runs on a local broker or Synadia Cloud.
 - 🧩 **[ext-via-nats](https://github.com/cihadkocasahan/ext-via-nats):** Drives a real, already-signed-in Chrome on another machine over NATS via a Chrome MV3 extension that dials outbound only — no debug port, no inbound access, existing logins preserved.
