@@ -83,3 +83,10 @@ As AI development tools have advanced, defining the problem, designing the archi
 - Unity 401 & Mobile Development — Oyun Akademisi (2024)
 - Git & GitHub Advanced Training (2024)
 - Computer Programming and IT Fundamentals — BTK Akademi (2021)
+
+---
+
+## Hobbies and Interests
+
+- Digital fabrication experiments with 3D printing, laser tools, and hobby CNC machines.
+- Hobby electronics experiments and microcontroller projects with ESP32.

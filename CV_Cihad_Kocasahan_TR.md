@@ -83,3 +83,10 @@ Yapay zekâ araçlarının gelişmesiyle birlikte kod yazmak kadar problemi doğ
 - Unity 401 & Mobile Development — Oyun Akademisi (2024)
 - Git & GitHub Uzmanlık Eğitimi (2024)
 - Bilgisayar Programcılığı & Temel BT — BTK Akademi (2021)
+
+---
+
+## Hobiler ve İlgi Alanları
+
+- 3B baskı, lazer işleme ve hobi tipi CNC makineleriyle dijital üretim denemeleri.
+- ESP32 ile mikrodenetleyici uygulamaları ve hobi elektroniği denemeleri.
