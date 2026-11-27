@@ -1,19 +1,18 @@
 # Hi there 👋, I'm Cihad
 
-> *"A fast horse is wild without a track; an AI agent is noise without architecture."*
+I have four and a half years of professional experience as a Delphi developer. I built modules for MES/ERP and healthcare systems, modernized legacy Delphi applications, developed Ministry of Health integrations, and automated deployments.
 
-Software developer bridging autonomous AI agents, tooling, and self-hosted infrastructure with enterprise Delphi/Object Pascal and modern stacks.
+Before moving into software development, I ran a technical support and IT services business for 14 years. I managed networks, remote access, backups, and user support for businesses and public institutions.
 
-### 🔭 Focus & Interests
-- **Autonomous AI Agents & MCP:** Model Context Protocol servers, agentic coding workflows, and multi-agent system architecture.
-- **Modern Delphi & Object Pascal:** Enterprise applications, DevEx modernization, and open-source tooling ([Awesome-Delphi-AI](https://github.com/cihadkocasahan/Awesome-Delphi-AI)).
-- **Systems & Infrastructure:** Proxmox VE virtualization, Linux homelab control planes, Docker containerization, and self-hosted automation.
+I am open to roles in software development, integration, IT operations, and systems administration. I start with the problem and the workflow, then choose the technology that fits. I use AI tools to analyze unfamiliar codebases and work across different stacks.
+
+- **Software development** — Build applications from scratch, fix bugs and performance issues, and modernize legacy code.
+- **IT operations and systems administration** — Support users, manage devices and accounts, maintain networks and backups, and deploy services with Proxmox and Docker.
+- **Integration and automation** — Connect systems through REST APIs and webhooks, automate deployments, and reduce manual work in recurring processes.
 
 ### 🚀 Selected Projects
 - 🔌 **[mcp-over-nats-sample](https://github.com/cihadkocasahan/mcp-over-nats-sample):** Minimal Rust example carrying MCP JSON-RPC between two PCs over NATS request/reply — no API, no direct IP. Three binaries (local-proxy, remote-bridge, demo-server); runs on a local broker or Synadia Cloud.
 - 🧩 **[ext-via-nats](https://github.com/cihadkocasahan/ext-via-nats):** Drives a real, already-signed-in Chrome on another machine over NATS via a Chrome MV3 extension that dials outbound only — no debug port, no inbound access, existing logins preserved.
-
-Full portfolio and architecture notes in the CV below.
 
 ### 📄 Curriculum Vitae / Özgeçmiş
 Detailed career history, technical stack, and enterprise experience:
