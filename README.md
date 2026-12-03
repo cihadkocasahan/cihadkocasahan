@@ -13,8 +13,12 @@ I am open to roles in software development, integration, IT operations, and syst
 **Technical interests** — 3D printing, laser work, hobby CNC, and ESP32 electronics.
 
 ### 🚀 Selected Projects
-- 🔌 **[mcp-over-nats-sample](https://github.com/cihadkocasahan/mcp-over-nats-sample):** Minimal Rust example carrying MCP JSON-RPC between two PCs over NATS request/reply — no API, no direct IP. Three binaries (local-proxy, remote-bridge, demo-server); runs on a local broker or Synadia Cloud.
+- 📚 **[Awesome-Delphi-AI](https://github.com/cihadkocasahan/Awesome-Delphi-AI):** Curated list of awesome tools, MCP servers, LSP intelligence, and AI-driven workflows for modern Delphi and Object Pascal development.
 - 🧩 **[ext-via-nats](https://github.com/cihadkocasahan/ext-via-nats):** Drives a real, already-signed-in Chrome on another machine over NATS via a Chrome MV3 extension that dials outbound only — no debug port, no inbound access, existing logins preserved.
+- 🔌 **[mcp-over-nats-sample](https://github.com/cihadkocasahan/mcp-over-nats-sample):** Minimal Rust example carrying MCP JSON-RPC between two PCs over NATS request/reply — no API, no direct IP. Three binaries (local-proxy, remote-bridge, demo-server); runs on a local broker or Synadia Cloud.
+- 🔁 **[TitForGit](https://github.com/cihadkocasahan/TitForGit):** Reciprocal GitHub engagement engine built with Tit-for-Tat logic, pure Python stdlib, zero external dependencies, and a ~20 MB Docker image.
+- 📒 **[Gelesiye-Delphi](https://github.com/cihadkocasahan/Gelesiye-Delphi):** Credit and customer account tracking desktop application built with Delphi 12 using modern VCL, MVVM, and SQLite as an educational and portfolio reference project.
+- 📄 **[Profile-PDF-Automator](https://github.com/cihadkocasahan/Profile-PDF-Automator):** Zero-config GitHub Actions CI/CD pipeline that renders Markdown resumes and docs into PDF assets and publishes them to Releases.
 
 ### 📄 Curriculum Vitae / Özgeçmiş
 Detailed career history, technical stack, and enterprise experience:
