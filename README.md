@@ -13,6 +13,7 @@ I am open to roles in software development, integration, IT operations, and syst
 **Technical interests** — 3D printing, laser work, hobby CNC, and ESP32 electronics.
 
 ### 🚀 Selected Projects
+- ⚓ **[keel](https://github.com/cihadkocasahan/keel):** Shared working kit and factory for agentic AI projects — agent contract, anchored templates, skills/teams, and machine-verified docs (`kit.mjs verify`) so any coding agent picks up where the last one left off. Node-only, MIT.
 - 📚 **[Awesome-Delphi-AI](https://github.com/cihadkocasahan/Awesome-Delphi-AI):** Curated list of awesome tools, MCP servers, LSP intelligence, and AI-driven workflows for modern Delphi and Object Pascal development.
 - 🧩 **[ext-via-nats](https://github.com/cihadkocasahan/ext-via-nats):** Drives a real, already-signed-in Chrome on another machine over NATS via a Chrome MV3 extension that dials outbound only — no debug port, no inbound access, existing logins preserved.
 - 🔌 **[mcp-over-nats-sample](https://github.com/cihadkocasahan/mcp-over-nats-sample):** Minimal Rust example carrying MCP JSON-RPC between two PCs over NATS request/reply — no API, no direct IP. Three binaries (local-proxy, remote-bridge, demo-server); runs on a local broker or Synadia Cloud.
