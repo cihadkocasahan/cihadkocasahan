@@ -18,8 +18,3 @@ I am open to roles in software development, integration, IT operations, and syst
 - 🔁 **[TitForGit](https://github.com/cihadkocasahan/TitForGit):** Reciprocal GitHub engagement engine built with Tit-for-Tat logic, pure Python stdlib, zero external dependencies, and a ~20 MB Docker image.
 - 📒 **[Gelesiye-Delphi](https://github.com/cihadkocasahan/Gelesiye-Delphi):** Credit and customer account tracking desktop application built with Delphi 12 using modern VCL, MVVM, and SQLite as an educational and portfolio reference project.
 - 📄 **[Profile-PDF-Automator](https://github.com/cihadkocasahan/Profile-PDF-Automator):** Zero-config GitHub Actions CI/CD pipeline that renders Markdown resumes and docs into PDF assets and publishes them to Releases.
-
-### 📄 Curriculum Vitae / Özgeçmiş
-Detailed career history, technical stack, and enterprise experience:
-- 🇹🇷 **[Türkçe Özgeçmiş (Markdown)](./CV_Cihad_Kocasahan_TR.md)** · **[📥 PDF İndir](https://github.com/cihadkocasahan/cihadkocasahan/releases/download/latest/CV_Cihad_Kocasahan_TR.pdf)**
-- 🇬🇧 **[English Resume (Markdown)](./CV_Cihad_Kocasahan_EN.md)** · **[📥 Download PDF](https://github.com/cihadkocasahan/cihadkocasahan/releases/download/latest/CV_Cihad_Kocasahan_EN.pdf)**
